@@ -32,7 +32,6 @@ class Password:
 
     def password_has_sequences(self, password):
         sequences = [f"{i}{i+1}{i+2}" for i in range(1,8)]
-        print(sequences)
 
         if any(seq in password for seq in sequences):
             print("Password must not have sequences 123 234 345...")
@@ -69,5 +68,6 @@ class Password:
         self.password_has_upper(self.password)
         self.password_has_sequences(self.password)
         self.password_has_repeated_characters(self.password)
+        print("Password Created Succesfully")
 
 my_password = Password().validate()
